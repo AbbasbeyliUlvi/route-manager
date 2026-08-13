@@ -1,0 +1,4 @@
+# Never commit TLS material — cert/key are secrets and environment-specific.
+*
+!.gitignore
+!README.md

@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+ <meta charset="utf-8">
+ <meta name="viewport" content="width=device-width, initial-scale=1">
+ <title>route-manager</title>
+ <style>
+   body { font-family: system-ui, sans-serif; max-width: 720px; margin: 4rem auto; padding: 0 1rem; color: #1a1a1a; }
+   code { background: #f0f0f0; padding: 0.1rem 0.35rem; border-radius: 4px; }
+   h1 { margin-bottom: 0.25rem; }
+   .muted { color: #666; }
+   ul { line-height: 1.8; }
+ </style>
+</head>
+<body>
+ <h1>route-manager</h1>
+ <p class="muted">An nginx-like HTTP server running on Node.js.</p>
+ <p>This page is served statically from <code>public/index.html</code>. Try these routes:</p>
+ <ul>
+   <li><code>GET /health</code> — a fixed <code>return</code> response</li>
+   <li><code>GET /old</code> — a <code>301</code> redirect to <code>/</code></li>
+   <li><code>GET /files/</code> — directory listing (autoindex)</li>
+   <li><code>GET /api/...</code> — reverse-proxied to the <code>app_backend</code> upstream</li>
+   <li><code>GET /admin</code> — HTTP basic auth (admin / changeme)</li>
+ </ul>
+</body>
+</html>

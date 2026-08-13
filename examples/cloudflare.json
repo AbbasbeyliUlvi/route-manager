@@ -1,0 +1,40 @@
+{
+ "logLevel": "info",
+ "accessLog": true,
+ "proxyTimeout": 30,
+
+ "servers": [
+   {
+     "listen": 443,
+     "host": "0.0.0.0",
+     "serverName": "abc.mydomain.com",
+     "ssl": {
+       "cert": "certs/origin.pem",
+       "key": "certs/origin.key"
+     },
+     "locations": [
+       {
+         "path": "/",
+         "proxyPass": "http://127.0.0.1:8081",
+         "proxyPreserveHost": true
+       }
+     ]
+   },
+   {
+     "listen": 443,
+     "host": "0.0.0.0",
+     "serverName": "bca.mydomain.com",
+     "ssl": {
+       "cert": "certs/origin.pem",
+       "key": "certs/origin.key"
+     },
+     "locations": [
+       {
+         "path": "/",
+         "proxyPass": "http://127.0.0.1:5000",
+         "proxyPreserveHost": true
+       }
+     ]
+   }
+ ]
+}

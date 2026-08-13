@@ -1,0 +1,2 @@
+This file is served from public/files/notes.txt.
+With nginx-style `root`, the request path /files/notes.txt maps to <root>/files/notes.txt.
